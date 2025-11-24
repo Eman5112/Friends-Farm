@@ -1,0 +1,683 @@
+:root {
+  --primary-color: #78c257;
+  --secondary-color: #ffd700;
+  --accent-color: #ff6b6b;
+  --text-color: #333;
+  --light-bg: #f0f8ff;
+  --white: #fff;
+  --dark-green: #4caf50;
+  --shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: "Cairo", sans-serif;
+  line-height: 1.6;
+  color: var(--text-color);
+  background-color: var(--light-bg);
+  direction: rtl;
+  text-align: right;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+h1,
+h2,
+h3 {
+  color: var(--dark-green);
+  margin-bottom: 15px;
+  font-size: 36px;
+}
+p {
+  margin-bottom: 10px;
+  font-size: 25px;
+}
+header {
+  background-color: var(--primary-color);
+  color: var(--white);
+  padding: 15px 0;
+  box-shadow: var(--shadow);
+}
+
+header h1 {
+  color: var(--white);
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 2.5em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+header nav a {
+  color: var(--white);
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.1em;
+  padding: 8px 15px;
+  border-radius: 20px;
+  transition: background-color 0.3s ease;
+}
+
+header nav a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.hero-section {
+  background: linear-gradient(to bottom, var(--light-bg), var(--white));
+  text-align: center;
+
+  border-bottom: 5px solid var(--secondary-color);
+}
+
+.hero-section h2 {
+  font-size: 3em;
+  color: var(--dark-green);
+  margin-bottom: 20px;
+}
+
+.hero-section p {
+  font-size: 1.3em;
+  color: var(--text-color);
+  margin-bottom: 30px;
+}
+
+.hero-image {
+  max-width: 80%;
+  height: auto;
+  margin-bottom: 40px;
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+}
+
+.btn {
+  background-color: var(--accent-color);
+  color: var(--white);
+  padding: 15px 30px;
+  border: none;
+  border-radius: 30px;
+  font-size: 1.2em;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn:hover {
+  background-color: #e65a5a;
+  transform: translateY(-3px);
+}
+.hero-flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hero-flex img {
+  width: 45%;
+}
+
+.hero-flex button {
+  width: fit-content;
+}
+
+.info-section {
+  background-color: var(--white);
+  padding: 50px 20px;
+  margin-bottom: 30px;
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+  animation: fadeIn 1s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.info-section h2 {
+  text-align: center;
+  font-size: 2.5em;
+  margin-bottom: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.content-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.content-row.reverse-row {
+  flex-direction: row-reverse;
+}
+
+.text-content {
+  flex: 2;
+  min-width: 300px;
+}
+
+.image-content {
+  flex: 1;
+  min-width: 250px;
+  text-align: center;
+}
+
+.section-image {
+  height: 65vh;
+  border-radius: 10px;
+  box-shadow: var(--shadow) 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 35vw;
+}
+
+.text-content ul {
+  list-style: none;
+  padding-right: 20px;
+  font-size: 19px;
+}
+
+.water,
+.smad {
+  margin-right: 60px;
+}
+
+.text-content ul li {
+  margin-bottom: 10px;
+  position: relative;
+  padding-right: 25px;
+}
+
+.text-content ul li::before {
+  content: "🌱";
+  position: absolute;
+  right: -16px;
+  color: var(--primary-color);
+  font-size: 1.2em;
+  top: 0;
+}
+
+.quiz-box {
+  background-color: var(--secondary-color);
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 40px;
+  box-shadow: var(--shadow);
+  margin-inline-start: 140px;
+}
+
+.quiz-box h3 {
+  color: var(--dark-green);
+  font-size: 1.8em;
+}
+
+.quiz-box p {
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+.quiz-options {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.quiz-btn {
+  background-color: var(--white);
+  color: var(--text-color);
+  border: 2px solid var(--dark-green);
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-size: 1.1em;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease,
+    border-color 0.3s ease;
+}
+
+.quiz-btn:hover {
+  background-color: var(--primary-color);
+  color: var(--white);
+  transform: translateY(-2px);
+  border-color: var(--primary-color);
+}
+
+.quiz-btn.correct-answer {
+  background-color: #4caf50;
+  color: var(--white);
+  border-color: #4caf50;
+}
+
+.quiz-btn.wrong-answer {
+  background-color: #f44336;
+  color: var(--white);
+  border-color: #f44336;
+}
+
+.feedback {
+  margin-top: 20px;
+  font-weight: bold;
+  font-size: 1.2em;
+}
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.tip-card {
+  background-color: var(--light-bg);
+  border-radius: 10px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: var(--shadow);
+  transition: transform 0.3s ease;
+}
+
+.tip-card:hover {
+  transform: translateY(-5px);
+}
+
+.tip-card img {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 15px;
+}
+
+.tip-card h3 {
+  color: var(--primary-color);
+  font-size: 1.5em;
+  margin-bottom: 10px;
+}
+
+.game-section {
+  text-align: center;
+  background-color: #e0ffe0;
+}
+
+.game-section p {
+  font-size: 1.2em;
+  margin-bottom: 30px;
+}
+
+.game-area {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  flex-wrap: wrap;
+  min-height: 300px;
+  border: 3px dashed var(--primary-color);
+  border-radius: 20px;
+  padding: 30px;
+  background-color: var(--white);
+  position: relative;
+}
+
+.draggable {
+  font-size: 4em;
+  cursor: grab;
+  transition: transform 0.1s ease;
+  position: absolute;
+  background-color: var(--white);
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow);
+}
+
+#water-drop {
+  right: 15%;
+  top: 20%;
+  color: #00bfff;
+}
+
+#fertilizer-bag {
+  left: 15%;
+  top: 20%;
+  color: #b8860b;
+  font-size: 3em;
+}
+
+.plant-target {
+  width: 150px;
+  height: 200px;
+  border: 3px dashed #ccc;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: #f9f9f9;
+  transition: border-color 0.3s ease, background-color 0.3s ease;
+  padding: 10px;
+}
+
+.plant-target img {
+  max-width: 100px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.plant-target.hovered {
+  border-color: var(--accent-color);
+  background-color: #fff0f0;
+}
+
+.plant-target.correct-drop {
+  border-color: var(--dark-green);
+  background-color: #e6ffe6;
+}
+
+.thirsty-plant {
+  position: absolute;
+  left: 25%;
+  bottom: 20%;
+}
+
+.weak-plant {
+  position: absolute;
+  right: 25%;
+  bottom: 20%;
+}
+
+.footer {
+  background: #1e1e2f;
+  color: #fff;
+  padding: 30px 0;
+  margin-top: 40px;
+  font-family: "Cairo", sans-serif;
+}
+
+.footer .container {
+  width: 90%;
+  margin: auto;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.footer-logos {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.footer-logo {
+  width: 110px;
+  height: auto;
+  border-radius: 8px;
+  background: #fff;
+  padding: 5px;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.3);
+}
+
+.footer-info h3 {
+  margin-bottom: 15px;
+  font-size: 22px;
+}
+
+.footer-info p {
+  margin: 5px 0;
+  font-size: 16px;
+}
+
+.student-info, 
+.supervisors {
+  margin-bottom: 15px;
+}
+
+footer strong {
+  color: #ffd369;
+}
+
+.footer p {
+  line-height: 1.7;
+}
+
+.footer-logo:hover {
+  transform: scale(1.05);
+  transition: 0.3s ease;
+}
+
+.footer-content {
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+  padding-bottom: 20px;
+}
+
+copyright {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-logos {
+    flex-direction: row;
+    justify-content: center;
+  }
+}
+@media (max-width: 992px) {
+  .hero-text {
+    text-align: center;
+  }
+  .hero-flex {
+    justify-content: center;
+  }
+  .section-image {
+    width: 80vw;
+    height: 60vh;
+  }
+  .text-content ul {
+    text-align: right;
+  }
+  .quiz-box {
+    margin: auto;
+  }
+  .water,
+  .smad {
+    margin-right: 25px;
+  }
+  .content-row,
+  .content-row.reverse-row {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .text-content ul li {
+    padding-right: 0;
+    display: inline-block;
+    width: 100%;
+  }
+
+  .text-content ul li::before {
+    position: relative;
+    right: auto;
+    margin-left: 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.8rem;
+    flex-direction: column;
+  }
+  .text-content ul {
+    text-align: right;
+  }
+
+  .water,
+  .smad {
+    margin: auto;
+  }
+  .watpic,
+  .smadpic {
+    width: 80vw;
+    height: 30vh;
+  }
+  .quiz-box {
+    margin: auto;
+    width: 80vw;
+  }
+  .smad {
+    max-width: fit-content;
+  }
+  .game-area {
+    height: 90vh;
+  }
+  .container {
+    padding: 15px;
+  }
+
+  .hero-section h2 {
+    font-size: 1.8rem;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .quiz-options {
+    flex-direction: column;
+  }
+  .quiz-btn {
+    width: 100%;
+  }
+
+  .game-area {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .draggables-container {
+    order: 1;
+    margin-bottom: 20px;
+  }
+
+  .targets-container {
+    order: 2;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .weak-plant {
+    bottom: 100px;
+    right: 20px;
+  }
+  .thirsty-plant {
+    bottom: 96px;
+    left: 17px;
+  }
+  .water-drop {
+    bottom: 100px;
+    left: 20px;
+  }
+
+  .plant-target {
+    width: 100%;
+    max-width: 200px;
+  }
+}
+@media (max-width: 480px) {
+  .hero-section h2 {
+    font-size: 1.8em;
+  }
+
+  .text-content ul {
+    text-align: right;
+  }
+
+  .water,
+  .smad {
+    margin: auto;
+  }
+  .watpic,
+  .smadpic {
+    width: 80vw;
+    height: 30vh;
+  }
+  .quiz-box {
+    margin: auto;
+    width: 80vw;
+  }
+  .smad {
+    max-width: fit-content;
+  }
+  .game-area {
+    height: 90vh;
+  }
+  .thirsty-plant {
+    bottom: 23px;
+    right: 80px;
+  }
+  .weak-plant {
+    top: 185px;
+    right: 80px;
+  }
+  .water-drop {
+    top: 10px;
+  }
+  #water-drop {
+    margin-top: -76px;
+  }
+  #fertilizer-bag {
+    margin-top: -76px;
+  }
+  .btn {
+    padding: 12px 25px;
+    font-size: 1em;
+  }
+
+  .info-section h2 {
+    font-size: 2em;
+  }
+
+  .quiz-btn {
+    font-size: 1em;
+    padding: 10px 20px;
+  }
+}

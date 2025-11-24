@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>مزرعة الأصدقاء</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <h1>🌾 مزرعة الأصدقاء 🚜</h1>
+        <nav>
+          <ul>
+            <li><a href="#water">💧 الماء السحري</a></li>
+            <li><a href="#fertilizer">✨ الأسمدة المغذية</a></li>
+            <li><a href="#tips">💡 نصائح المزارع الصغير</a></li>
+            <li><a href="#game">🎲 لعبة المزرعة</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="hero" class="hero-section">
+        <div class="container">
+          <div class="kero hero-flex">
+            <div class="keroo">
+              <h2>مرحباً بك في مزرعتنا الممتعة!</h2>
+              <p>هنا سنتعلم كيف نساعد نباتاتنا لتنمو بصحة وقوة!</p>
+              <button id="startLearning" class="btn">هيا نبدأ التعلم!</button>
+            </div>
+            <img
+              src="./assets/photos/اطفال يزرعون .jpeg"
+              alt="أطفال يزرعون في مزرعة كرتونية"
+              class="hero-image watpic"
+            />
+          </div>
+        </div>
+      </section>
+      <section id="water" class="info-section">
+        <div class="container water">
+          <h2>💧 الماء السحري: حياة النباتات</h2>
+          <div class="content-row">
+            <div class="text-content">
+              <p>
+                الماء هو أهم صديق للنباتات! مثلنا تماماً، تحتاج النباتات للماء
+                لتشرب وتكبر. بدون الماء، تصبح النباتات حزينة وذابلة.
+              </p>
+              <h3>كيف نسقي نباتاتنا بحكمة؟</h3>
+              <ul>
+                <li>
+                  <strong>لا نسرف في الماء:</strong> مثلما لا نشرب كل الماء في
+                  العالم، لا تحتاج النباتات لكل الماء في الحديقة.
+                </li>
+                <li>
+                  <strong>نسقي في الصباح الباكر أو المساء:</strong> حتى لا يتبخر
+                  الماء بسرعة بسبب الشمس الحارة.
+                </li>
+                <li>
+                  <strong>نستخدم مرشة صغيرة:</strong> لنسقي النباتات برفق، وليس
+                  بدلو كبير!
+                </li>
+                <li>
+                  <strong>راقب التربة:</strong> إذا كانت التربة رطبة، لا تضف
+                  ماءً إضافيًا.
+                </li>
+                <li>
+                  <strong>استخدم ماء المطر إن وجد:</strong> فهو مفيد أكثر
+                  للنباتات وأرخص!
+                </li>
+                <li>
+                  <strong>لا تبلل الأوراق كثيراً:</strong> بلل قاعدة النبات
+                  لتجنب أمراض الفطر.
+                </li>
+                <li>
+                  <strong>قسم الري لأيام مختلفة:</strong> بعض النباتات تحتاج ري
+                  متكرر وقليل بدلاً من كمية كبيرة مرة واحدة.
+                </li>
+              </ul>
+            </div>
+            <div class="image-content">
+              <img
+                src="./assets/photos/طفل يسقي.png"
+                alt="طفل يسقي نباتات بمرشة"
+                class="section-image watpic"
+              />
+            </div>
+          </div>
+          <div class="quiz-box">
+            <h3>سؤال المزارع الصغير:</h3>
+            <p>متى أفضل وقت لسقي النباتات؟</p>
+            <div class="quiz-options">
+              <button class="quiz-btn" data-answer="wrong">
+                في منتصف النهار الحار
+              </button>
+              <button class="quiz-btn" data-answer="correct">
+                في الصباح الباكر أو المساء
+              </button>
+              <button class="quiz-btn" data-answer="wrong">
+                في الليل المتأخر
+              </button>
+            </div>
+            <p id="water-feedback" class="feedback"></p>
+          </div>
+        </div>
+      </section>
+      <section id="fertilizer" class="info-section">
+        <div class="container smad">
+          <h2>✨ الأسمدة المغذية: طعام النباتات</h2>
+          <div class="content-row reverse-row">
+            <div class="image-content">
+              <img
+                src="./assets/photos/سماد.png"
+                alt="كيس سماد كرتوني"
+                class="section-image smadpic"
+              />
+            </div>
+            <div class="text-content">
+              <p>
+                الأسمدة مثل الطعام الصحي الذي نتناوله لنصبح أقوياء. هي تعطي
+                النباتات الفيتامينات والمعادن التي تحتاجها لتنمو وتثمر فواكه
+                وخضروات لذيذة.
+              </p>
+              <h3>كيف نستخدم الأسمدة بأمان؟</h3>
+              <ul>
+                <li>
+                  <strong>نسأل الكبار أولاً:</strong> لا نضع السماد أبداً بدون
+                  مساعدة الكبار.
+                </li>
+                <li>
+                  <strong>كمية صغيرة تكفي:</strong>
+                  القليل من السماد يكفي. الكثير قد يؤذي النبات.
+                </li>
+                <li>
+                  <strong>أنواع مختلفة:</strong> هناك أسمدة طبيعية مثل سماد
+                  الحيوانات وأوراق الشجر المتحللة، وهي الأفضل!
+                </li>
+                <li>
+                  <strong>تجنب وضع السماد على الجذور مباشرة:</strong> حتى لا
+                  تحترق النباتات الصغيرة.
+                </li>
+                <li>
+                  <strong>استخدم السماد العضوي:</strong> إنه أكثر أمانًا وصديق
+                  للبيئة.
+                </li>
+                <li>
+                  <strong>تابع نمو النبات:</strong> أضف السماد حسب الحاجة وليس
+                  بشكل ثابت كل مرة.
+                </li>
+                <li>
+                  <strong>احفظ السماد بعيداً عن متناول الأطفال:</strong> لتجنب
+                  أي حادث غير مرغوب فيه.
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="quiz-box">
+            <h3>سؤال المزارع الصغير:</h3>
+            <p>ماذا تفعل الأسمدة للنباتات؟</p>
+            <div class="quiz-options">
+              <button class="quiz-btn" data-answer="wrong">تجعلها تنام</button>
+              <button class="quiz-btn" data-answer="correct">
+                تعطيها الغذاء لتنمو
+              </button>
+              <button class="quiz-btn" data-answer="wrong">تجعلها تطير</button>
+            </div>
+            <p id="fertilizer-feedback" class="feedback"></p>
+          </div>
+        </div>
+      </section>
+      <section id="tips" class="info-section">
+        <div class="container">
+          <h2>💡 نصائح المزارع الصغير</h2>
+          <div class="tips-grid">
+            <div class="tip-card">
+              <img src="./assets/photos/شمس.png" alt="أيقونة شمس" />
+              <h3>الشمس مهمة!</h3>
+              <p>
+                النباتات تحب الشمس تماماً مثلنا. تأكد أن نباتاتك تحصل على ضوء
+                الشمس الكافي.
+              </p>
+            </div>
+            <div class="tip-card">
+              <img src="./assets/photos/يد تزرع.png" alt="أيقونة يد تزرع" />
+              <h3>ازرع بذورك</h3>
+              <p>
+                تجربة زراعة بذرة صغيرة ومشاهدتها تكبر متعة لا توصف. ابدأ ببذور
+                سهلة!
+              </p>
+            </div>
+            <div class="tip-card">
+              <img src="./assets/photos/دودة الارض.png" alt="أيقونة حشرة" />
+              <h3>احمِ نباتاتك</h3>
+              <p>
+                بعض الحشرات قد تؤذي النباتات. تعلم كيف تحميها بطرق طبيعية وصديقة
+                للبيئة.
+              </p>
+            </div>
+            <div class="tip-card">
+              <img
+                src="./assets/photos/اعادة تدوير.png"
+                alt="أيقونة إعادة تدوير"
+              />
+              <h3>قلل النفايات</h3>
+              <p>
+                يمكننا استخدام بقايا الطعام الصحية (مثل قشور الخضروات) لعمل سماد
+                طبيعي!
+              </p>
+            </div>
+            <div class="tip-card">
+              <img src="./assets/photos/شجرة.png" alt="أيقونة شجرة" />
+              <h3>راقب البيئة المحيطة</h3>
+              <p>
+                تأكد أن النباتات ليست قرب أماكن ملوثة أو حشرات ضارة، لتظل صحية
+                وقوية.
+              </p>
+            </div>
+            <div class="tip-card">
+              <img src="./assets/photos/ابريق.png" alt="أيقونة رشاش ماء" />
+              <h3>الري المنتظم</h3>
+              <p>
+                احرص على ري نباتاتك بانتظام وبكمية مناسبة لتبقى صحية وسعيدة، مع
+                مراعاة عدم الإفراط في الماء.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="game" class="info-section game-section">
+        <div class="container">
+          <h2>🎲 لعبة المزرعة: ساعد النباتات!</h2>
+          <p>
+            اسحب قطرة الماء إلى النبتة العطشانة، وكيس السماد إلى النبتة الضعيفة
+            لتساعدها على النمو!
+          </p>
+          <div class="game-area">
+            <div class="draggable water-drop" id="water-drop" draggable="true">
+              💧
+            </div>
+            <div
+              class="draggable fertilizer-bag"
+              id="fertilizer-bag"
+              draggable="true"
+            >
+              ✨
+            </div>
+            <div class="plant-target thirsty-plant" id="thirsty-plant">
+              <img src="./assets/photos/نبتة ذابلة.png" alt="نبتة ذابلة" />
+              <p>نبتة عطشانة!</p>
+            </div>
+            <div class="plant-target weak-plant" id="weak-plant">
+              <img src="./assets/photos/نبتة ضعيفة.png" alt="نبتة ضعيفة" />
+              <p>نبتة ضعيفة!</p>
+            </div>
+          </div>
+          <p id="game-message" class="feedback"></p>
+        </div>
+      </section>
+    </main>
+        <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-logos">
+            <img src="assets\photos\لوجو المحافظة.png"  alt="لوجو المحافظة" class="footer-logo">
+            <img src="assets\photos\لوجو المدرسة.png" alt="لوجو المدرسة" class="footer-logo">
+          </div>
+          <div class="footer-info">
+            <h3> مسابقة المبتكر الصغير</h3>
+            <div class="student-info">
+              <p><strong>اسم الطالبة:</strong> نورهان أحمد سعد</p>
+              <p><strong>الصف:</strong> الثاني الإعدادي</p>
+              <p><strong>المدرسة:</strong> مدرسة القلعة الإعدادية</p>
+            </div>
+            <div class="supervisors">
+              <p><strong>إشراف:</strong></p>
+              <p>الأستاذة هدى صبحي</p>
+              <p>الأستاذة عبير مصطفى</p>
+            </div>
+          </div>
+        </div>
+        <p class="copyright">&copy; 2025 مزرعة الأصدقاء . كل الحقوق محفوظة.</p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
